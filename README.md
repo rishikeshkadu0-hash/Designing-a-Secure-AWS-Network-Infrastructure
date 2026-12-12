@@ -8,10 +8,6 @@ Designed and implemented a custom AWS VPC infrastructure with a publicly accessi
 
 The project focuses on network segmentation, controlled access, and secure communication between EC2 instances.
 
-## Architecture Diagram
-
-![AWS Network Architecture](architecture/aws-architecture.png)
-
 ## AWS Infrastructure
 
 | Component | Configuration |
@@ -54,10 +50,6 @@ The project focuses on network segmentation, controlled access, and secure commu
 - Connected to MariaDB using the private IP address.
 - Successfully created a database table, inserted a record, and retrieved the data.
 
-## Screenshots
-
-AWS configuration and implementation evidence is available in the `screenshots/` folder.
-
 ## Technologies Used
 
 - Amazon Web Services (AWS)
@@ -71,14 +63,6 @@ AWS configuration and implementation evidence is available in the `screenshots/`
 - Nginx
 - MariaDB
 - Linux / SSH
-
-## Project Report
-
-[View Project Report](report/Minor-Project-2-Report.pdf)
-
-## Demo Video
-
-Add the Loom recording link here after confirming the video is uploaded and accessible.
 
 ## Learning Outcomes
 
